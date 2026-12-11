@@ -29,7 +29,7 @@ const alex = {
 | :-: | --- | --- |
 | 🧲 | **AcoLeads** | AI-agent CRM: ReAct agents with GraphRAG retrieval (Go, Eino, pgvector) that qualify and nurture leads, with anti-hallucination guardrails |
 | 🎬 | **Video & marketing pipeline** | Agents research, script, render and visually check course and social videos; publishing waits for human approval |
-| 🛤️ | **[8sync](https://github.com/8-Sync-Dev/8sync)** | One Rust binary that runs Claude Code with guard, verify and stop gates, from small edits to multi-task autopilot |
+| 🛤️ | **[8sync](https://8syncdev.com)** | One Rust binary that runs Claude Code with guard, verify and stop gates, from small edits to multi-task autopilot. Core is private; public releases: [zus-releases](https://github.com/8-Sync-Dev/zus-releases), [kilop-releases](https://github.com/8-Sync-Dev/kilop-releases) |
 | 🧠 | **[mind0](https://mind0.8syncdev.com)** | Shared memory for agent fleets: Retain → Extract → Recall → Reflect over an entity graph, with fact supersession and per-answer cost telemetry |
 | ⚡ | **[ZUS](https://zus.8syncdev.com)** | Local-first AI IDE (Tauri 2 + Rust, 22.3 MB installer) with a plan → act → verify coding agent |
 
@@ -48,7 +48,7 @@ const alex = {
 
 | Repo | | |
 | --- | --- | --- |
-| [**8-Sync-Dev/8sync**](https://github.com/8-Sync-Dev/8sync) | Claude Code on autopilot, with rails. Windows · macOS · Linux | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/8sync?style=flat-square&color=017FFD) |
+| [**8sync**](https://8syncdev.com) | 8sync core (private) — public releases: [zus-releases](https://github.com/8-Sync-Dev/zus-releases), [kilop-releases](https://github.com/8-Sync-Dev/kilop-releases). Windows · macOS · Linux | |
 | [**8-Sync-Dev/flash-term**](https://github.com/8-Sync-Dev/flash-term) | A Windows 11 terminal setup: WezTerm, CLI tools, dev runtimes, local GGUF server | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/flash-term?style=flat-square&color=017FFD) |
 | [**8-Sync-Dev/claude-desktop-linux**](https://github.com/8-Sync-Dev/claude-desktop-linux) | One-command installer for Claude Desktop on Linux | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/claude-desktop-linux?style=flat-square&color=017FFD) |
 | [**ollama-docker-web-application**](https://github.com/8syncdev/ollama-docker-web-application) | AI agent web app on local LLMs (Ollama + Docker) | ![stars](https://img.shields.io/github/stars/8syncdev/ollama-docker-web-application?style=flat-square&color=017FFD) |
