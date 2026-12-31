@@ -21,7 +21,7 @@ I'm Nguyễn Phương Anh Tú (Alex), founder of [8 Sync](https://github.com/8-S
 
 <a href="https://github.com/8syncdev/blood-anything"><img src="https://raw.githubusercontent.com/8syncdev/blood-anything/main/site/public/og.png" alt="blood-anything: port one Rust function to Blood, catch the answer that changed." width="100%" /></a>
 
-Port one Rust function at a time to [Blood](https://blood-lang.org). It runs both versions on the same inputs and refuses the port when a single bit differs. It is experimental and tested on Windows 11.
+Port one Rust function at a time to [Blood](https://blood-lang.org). It runs both versions on the same inputs and refuses the port when a single bit differs on the inputs tried. It is experimental and tested on Windows 11.
 
 [Code](https://github.com/8syncdev/blood-anything) · [How it works](https://8syncdev.github.io/blood-anything/)
 
@@ -32,7 +32,6 @@ Port one Rust function at a time to [Blood](https://blood-lang.org). It runs bot
 | [**blood-anything**](https://github.com/8syncdev/blood-anything) | Ports Rust functions to Blood and compares the answers |
 | [**flash-term**](https://github.com/8-Sync-Dev/flash-term) | A Windows 11 terminal setup: WezTerm, command-line tools, dev runtimes and a local model server |
 | [**oh-my-agy**](https://github.com/8-Sync-Dev/oh-my-agy) | A long-running harness and live Rust status line for Google's Antigravity CLI |
-| [**claude-desktop-linux**](https://github.com/8-Sync-Dev/claude-desktop-linux) | Installs Claude Desktop on Linux with one command |
 
 ## Live products
 
@@ -40,8 +39,8 @@ Port one Rust function at a time to [Blood](https://blood-lang.org). It runs bot
 | --- | --- |
 | [**8 Sync Coding**](https://coding.8syncdev.com) | Practise algorithms and get your code judged |
 | [**8 Sync Courses**](https://course.8syncdev.com) | Programming and AI courses in Vietnamese |
-| [**8 Sync News**](https://news.8syncdev.com) | AI and developer news in Vietnamese |
-| [**KiLop**](https://kilop.8syncdev.com) | A desktop workspace for AI agents |
+| [**8 Sync News**](https://news.8syncdev.com) | AI and developer news for Vietnamese readers |
+| [**kilop**](https://kilop.8syncdev.com) | A desktop workspace for AI agents |
 
 ## Research
 
